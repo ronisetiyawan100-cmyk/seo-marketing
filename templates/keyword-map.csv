@@ -1,0 +1,4 @@
+keyword,intent,target_page,funnel_stage,priority,status,source,notes
+"example: personalized cat mug with name",transactional,/products/personalized-cat-mug,buy,P1,planned,Google autocomplete,"fictional example row — replace"
+"example: best gift for cat lovers",commercial,/guides/gifts-for-cat-lovers,compare,P2,planned,People also ask,"fictional example row — replace"
+"example: how to stop cat scratching furniture",informational,/guides/cat-scratching,learn,P3,planned,Search Console,"fictional example row — replace"
